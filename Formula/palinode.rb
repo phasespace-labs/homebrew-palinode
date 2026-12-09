@@ -3,8 +3,8 @@ class Palinode < Formula
 
   desc "Git-native persistent memory for AI agents"
   homepage "https://github.com/phasespace-labs/palinode"
-  url "https://github.com/phasespace-labs/palinode/archive/refs/tags/v0.26.0.tar.gz"
-  sha256 "842585b8345b1c438d22bc348feb20599ae9f9d74e4352178d133f2cb5590f40"
+  url "https://github.com/phasespace-labs/palinode/archive/refs/tags/v0.27.0.tar.gz"
+  sha256 "7309681b3566a2c5171c1fb70710dd09fa02c28f10dbec084082cb77f549ec3a"
   license "MIT"
 
   depends_on "rust" => :build
